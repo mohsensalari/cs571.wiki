@@ -1,7 +1,9 @@
 # AdaGrad vs Perceptron
 
 As can be seen from the chart below, Adaptive Gradient Descent Algorithm works better than the Perceptron. This behavior does not change when either of the two algorithms go through more iterations.
-adavsperceptro
+
+
+![Adaptive Gradient Descent vs Perceptron](https://github.com/mohsensalari/cs571/blob/master/src/test/resources/img/adaavgperc.png)
 
 The difference is even more vivid when we complement the Adaptive Gradient Descent with averaging (Fig 2). 
 
