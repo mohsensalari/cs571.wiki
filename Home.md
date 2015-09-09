@@ -1,2 +1,2 @@
-# [Quiz 1](quiz1)
+# [Quiz 1](Part-of-Speech Tagging Results)
 
