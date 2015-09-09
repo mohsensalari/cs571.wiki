@@ -1,5 +1,6 @@
-* [quiz1](Quiz 1).
 #### CS571: Natural Language Processing
+
+* [quiz1](Quiz 1).
 * [Syllabus](Syllabus).
 * [Schedule](Schedule).
 * [Reading](Reading).
