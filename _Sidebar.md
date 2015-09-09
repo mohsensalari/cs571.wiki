@@ -1,6 +1,6 @@
 #### CS571: Natural Language Processing
 
-* [Quiz 1](quiz1).
+* [Quiz 1](Part-of-Speech Tagging Results).
 * [Syllabus](Syllabus).
 * [Schedule](Schedule).
 * [Reading](Reading).
