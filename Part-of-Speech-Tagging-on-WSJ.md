@@ -2,6 +2,8 @@ Running the part of speech tagging, using an Adaptive Gradient Descent algorithm
 
 `batch ratio = 0.1, average = false, learning rate = 0.01, decaying rate = 0.4, bias = 0.0`
 
-I got a final score of > 97.19.
+I got a final score of 
+>97.19.
 
-Higher Batch Ratio, would intuitively increase the precision, at the cost of computation power. Using the limited computing power that I had, I changed the `Batch Ratio` parameter to 0.2, a slight performance improvement occurd, giving a final score of '> 97.22'.
+Higher Batch Ratio, would intuitively increase the precision, at the cost of computation power. Using the limited computing power that I had, I changed the `Batch Ratio` parameter to 0.2, a slight performance improvement occurd, giving a final score of 
+> 97.22.
