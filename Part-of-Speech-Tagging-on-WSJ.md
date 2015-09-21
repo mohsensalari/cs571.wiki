@@ -7,3 +7,6 @@ I got a final score of
 
 Higher Batch Ratio, would intuitively increase the precision, at the cost of computation power. Using the limited computing power that I had, I changed the `Batch Ratio` parameter to 0.2, a slight performance improvement occurd, giving a final score of 
 > 97.22.
+
+Reducing the batch ratio to increase the speed, and then decreasing `label cutoff` and `feature cutoff` to two and 1, the final score remained 
+> 97.22.
