@@ -5,7 +5,8 @@ To compute a Word Vector, we need to compute the similarity of a word in a given
 
 To do this We build a distribution of words in the vocabulary, and decides which words to sample out of the vocabulary. Then use this distribution to select our sample words, paying attention not to chose the very word we are trying to compute its Word2Vec:
 
-```java	private int[] getNegativeSamples(Random rand, int word)
+```java
+	private int[] getNegativeSamples(Random rand, int word)
 	{
 		IntSet set = new IntOpenHashSet();
 		int target;
