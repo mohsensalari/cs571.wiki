@@ -20,3 +20,13 @@ To do this We build a distribution of words in the vocabulary, and decides which
 		return set.toIntArray();
 	}
 ```
+
+What we do after selecting our negative samples is that we learn a BagofWords with the correct word and context, and give a label of '1' to it (meaning that this word does belong to this context), and for each of the negative samples learn another model, with a '0' label:
+
+```java
+learnBagOfWords(1, word, syn1, neu1, neu1e, alpha);
+		
+		for (int sample : getNegativeSamples(rand, word))
+			learnBagOfWords(0, sample, syn1, neu1, neu1e, alpha);
+
+```
