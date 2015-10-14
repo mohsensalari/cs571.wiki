@@ -1,4 +1,4 @@
-To be able to accomplish the task, first I had to come up with a definition of a true match. I have defined taken a true match between two NERNodes to be the case when they have the same named entity tag, and the same word form, and implemented the isExactMatch in [linktoNERNODE] as follows:
+To be able to accomplish the task, first I had to come up with a definition of a true match. I have defined taken a true match between two NERNodes to be the case when they have the same named entity tag, and the same word form, and implemented the `isExactMatch` in [NERNode](../blob/master/src/main/java/edu/emory/mathcs/nlp/component/ner/NERNode.java) as follows:
 
 ````java
 	public boolean isExactMatch(NERNode target){//same NamedEntityTag + same WordFrom
