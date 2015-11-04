@@ -19,7 +19,7 @@ public class quiz6 {
 		 		if (!dependent.equals(predicate))
 		 			list.add(dependent);
 			}
-		 	//dependants of the ancesstors
+		 	//dependents of the ancesstors
 		 	NLPNode ancestor = predicate.getDependencyHead();
 		 	while (!ancestor.equals(null)){
 		 		dependents = ancestor.getDependentList();
