@@ -1,4 +1,4 @@
-'''java
+```java
 
 package edu.emory.mathcs.nlp.emorynlp.srl;
 import java.lang.reflect.Array;
@@ -43,4 +43,4 @@ public class quiz6 {
 
 
 
-'''`
+```
